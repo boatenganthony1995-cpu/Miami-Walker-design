@@ -1,0 +1,81 @@
+/* Styling the Trusted By Section */
+
+.trusted-title {
+    font-family: Inter;
+    font-weight: 500;
+    font-style:medium;
+    font-size: 0.875rem;
+    line-height: 1.137rem;
+    text-align: center;
+    margin-bottom: 5rem;
+    letter-spacing: 0.048rem;
+}
+
+.trusted-content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    /* gap: 2rem; */
+    
+}
+
+.paperz,
+.dorfus,
+.gobona,
+.martino,
+.square {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    text-align: center;
+}  
+
+.trusted-content span{
+    display: block;
+    /* text-align: center; */
+    font-size: 0.5rem;
+    font-weight: 500;
+    color: #555;
+    
+}
+.trusted-content img {
+    /* margin: 1rem auto;
+    gap: 1rem; */
+    padding:0 0.5rem;
+}
+
+
+
+
+@media (max-width: 768px) {
+    
+    .trusted-container {
+    padding: 6rem 2rem;
+}
+
+
+    .paperz,
+    .gobona{
+        display:none;
+    }
+
+    .trusted-content {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .trusted-content img {
+    /* margin: 1rem auto;
+    gap: 1rem; */
+    padding:0 0.5rem;
+}
+}    
+
+@media screen and (min-width: 996px){
+    
+     .trusted-container {
+    padding: 10rem;
+    }
+    
+    
+} 

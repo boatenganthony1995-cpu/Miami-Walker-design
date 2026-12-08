@@ -1,87 +1,211 @@
+/* Styling the hero section */
+
+.hero-section{
+    padding:0 2rem;
+}
+
 .hero-container{
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        /* text-align: center; */
-        padding: 2rem 1rem;
     
+    max-width:1200px; 
+    margin:0 auto;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    
+}
+
+.hero-content{
+    flex:1;
+    /* align-items:center; */
+    /* justify-content:center; */
+
+}
+
+.hero-content h1{
+    line-height:0.9;
+    margin-bottom:25px;
+} 
+
+/*  IMAGE */
+
+.hero-img{
+    flex:1;
+    
+} 
+
+ .hero-img img{
+    
+    display:block;
+    object-fit:cover;
+} 
+
+.miami{
+    font-family:var(--primary-font);
+    font-weight:800;
+    font-style:extra-bold;
+    text-transform:uppercase;
+}
+
+ .walker{
+    display:block;
+    font-size:10.625rem;
+    color:#000;
+    font-family:var(--primary-font);
+    font-weight:800;
+    font-style:extra-bold;
+    text-transform:uppercase;
+ }
+
+/* CONTENT */
+
+
+
+
+.hero-txt{
+    max-width:420px;
+    color:#666666;
+    font-size:1rem;
+    line-height:1.8;
+    margin-bottom:40px;
+}
+
+/* BUTTON  */
+
+.book-btn{
+    position:relative;
+    width:172px;
+    height:67px;
+}
+
+.book-btn-bg{
+    position:absolute;
+    top:5px;
+    left:7px;
+    width:100%;
+    height:100%;
+    background:linear-gradient(  #4d34e3, #e93470);
+}
+
+.book-txt{
+    position:absolute;
+    width:100%;
+    height:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family: var(--primary-font);
+    font-size:1rem;
+    background:#000;
+    color:#fff;
+}
+
+/* MOBILE DESIGN */
+
+@media screen and (max-width:768px){
+
+    .hero-container{
+        flex-direction:column;
+        gap:0;
     }
 
+    /* IMAGE FIRST */
     .hero-img{
-        width: 100%;
-        /* display: flex;
-        justify-content: center; */
-        max-width: 320px;
+        order:1;
+        width:100%;
+        position:relative;
     }
 
     .hero-img img{
-        width: 100%;
-        max-width: 320px;
-        height: auto;
-        display: block;
+        width:100%;
+        max-width:100%;
     }
 
+    /* CONTENT SECOND */
     .hero-content{
-        text-align: center;
-        /* display: flex;
-        flex-direction: column;
-        align-items: center; */
-        position: relative;
-        z-index: 2;
+        order:2;
+        text-align:center;
+        margin-top:-70px;
+        display:flex;
+        flex-direction:column;
+        align-items:center;
     }
 
-    .hero-content h1{
-        line-height: 0.9;
-        margin-bottom: 1rem;
-    }
-
+    /* MIAMI ON IMAGE */
     .miami{
-        display: block;
-        color: #c50e0e;
-        font-size: 4rem;
-        line-height: 1;
-        font-weight: 700;
+        font-size:3.894rem;
+        display:block;
+        color:#fff;
+        background:none;
+        -webkit-text-fill-color:#fff;
+        position:relative;
+        /* z-index:10; */
     }
 
     .walker{
-        display: block;
-        color: #111;
-        font-size: 4rem;
-        font-weight: 700;
+        display:block;
+        font-size:3.894rem;
+        color:#000;
+        margin-top:5px;
     }
 
     .hero-txt{
-        max-width: 300px;
-        font-size: 1rem;
-        line-height: 1.6;
-        margin-bottom: 2rem;
-        color:#666;
+        max-width:100%;
+        font-size:20px;
+        line-height:1.7;
+        margin:20px auto 35px;
+        text-align:center;
     }
 
     .book-btn{
-        position: relative;
-        width: 130px;
-        height: 45px;
+        margin-bottom:20px;
     }
 
-    .book-btn .btn-bg{
-        position: absolute;
-        width: 100%;
-        height: 100%;
-        top: 5px;
-        left: 7px;
-        background: linear-gradient(90deg, #4f46e5, #ec4899);
+}
+
+
+@media screen and (min-width: 1024px) {
+    
+    .hero-container{
+        display:flex;
+        flex-direction:row-reverse;
+    }
+    
+    
+    .hero-img{
+    flex:1;
+    /* width:50.938rem;
+    height:100%; */
+    } 
+
+    .miamia{
+        font-size:10.625rem;
     }
 
-    .book-txt{
-        position: relative;
-        z-index: 1;
-        width: 100%;
-        height: 100%;
-        background: #000;
-        color: #fff;
-        text-decoration: none;
-        display: flex;
-        justify-content: center;
-        align-items: center;
+    .hero-img img{
+        width:100%;
+        max-width:500px;
+        display:block;
+        object-fit:cover;
+    } 
+
+    .miami{
+        font-size:10.625rem;
+        font-weight:800;
+        background:linear-gradient( 90deg, #6144ff, #9747ff, #ff4d8d);
+        -webkit-background-clip:text;
+        -webkit-text-fill-color:transparent;
     }
+
+     .walker{
+        font-size:10.625rem;
+        color:#000;
+        margin-right:-100px;
+        position:relative;
+    }
+
+    .r-letter{
+    color:#fff;
+    }
+    
+}
+
