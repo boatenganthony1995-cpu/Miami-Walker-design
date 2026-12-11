@@ -1,0 +1,275 @@
+
+.latest-blog{
+    margin-top:7rem;
+    background-color: #000;
+    padding:3rem 5rem;
+}
+
+
+
+.blog-title{
+        font-size:0.875rem;
+        font-weight:600;
+        background:linear-gradient( #5635dd,  #e63573);
+        -webkit-background-clip:text;
+        -webkit-text-fill-color:transparent;
+        font-family:var(--primary-font);
+        letter-spacing:0.05rem;
+        font-style: SemiBold;
+        margin-bottom: 0;
+   }
+
+.blog-subtitle{
+    font-family:var(--secondary-font);
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 1.75rem;
+    line-height: 135%;
+    color:#fff;
+    margin:0 0 2rem 0;
+}
+
+.blog-btn{
+    position:relative;
+    width:172px;
+    height:67px;
+    margin-bottom:2rem;
+}
+
+.blog-btn-bg{
+    position:absolute;
+    top:5px;
+    left:7px;
+    width:100%;
+    height:100%;
+    background:linear-gradient(  #4d34e3, #e93470);
+}
+
+
+.blog-btn-txt{
+    position:absolute;
+    width:100%;
+    height:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family: Urbanist;
+    font-weight:500;
+    font-style:medium;
+    font-size:0.819rem;
+    background:#fff;
+    color:#000;
+}
+
+.blog-txt-1{
+    font-family: var(--primary-font);
+    font-weight: 500;
+    font-size: 0.467rem;
+    font-style:medium;
+    color:#888888;
+    padding:1rem 1rem;
+   
+}
+
+ .blog-txt-2{
+    font-family: var(--secondary-font);
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 1.119rem;
+    color:#fff;
+    padding: 0.51rem 1rem;
+    
+    
+} 
+
+.blog-p{
+    font-family: var(--primary-font);
+    font-weight: 500;
+    font-style: medium;
+    font-size: 0.575rem;
+    color:#aaaaaa;
+    padding: 0 1rem;
+    /* margin: 3rem 4rem 0; */
+    
+}
+
+.blog-txt-3{
+    font-family: var(--primary-font);
+    font-weight: 700;
+    font-style:Bold;
+    font-size: 0.575rem;
+    /* font-size: 1rem; */
+    letter-spacing: 18%;
+    color:#fff;
+    padding: 2rem 1rem; 
+    
+   
+}
+
+
+
+ .blog-image-mobile{
+        position:relative;
+        width: 100%;
+        height: 100%;
+}
+
+.blog-overlay{
+    width:80%;
+    background:#000;
+    /* padding:0 0 0 1rem; */
+
+    position:relative;
+    margin-top:-70px;
+    /* margin-left:auto; */
+    margin-left:3rem;
+
+    z-index:1;
+}
+
+
+
+
+/* Styling the Mobile section */
+
+@media screen and (max-width:768px){
+    .latest-blog{
+    padding:5rem 5rem;
+    }
+
+    .blog-image{
+        display: none;
+    }
+
+    .blog-image-tablet{
+        display: none;
+    }
+
+  
+
+
+}
+
+
+
+
+
+/* Styling the Tablet section */
+
+@media screen and (min-width:768px) and (max-width:990px){
+
+    .blog-image{
+        display: none;
+    }
+
+    .blog-image-mobile{
+        display:none;
+    }
+
+    .blog-subtitle{
+        font-size: 2rem;
+    }
+
+    .blog-content{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+
+    }
+
+    .latest-blog-card{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    .blog-txt-1{
+        font-size: 0.813rem;
+    }
+
+    .blog-txt-2{
+        font-size:1.5rem;
+    }
+
+    .blog-p{
+        font-size:0.771rem;
+    }
+
+    .blog-txt-3{
+        font-size: 0.771rem;
+    }
+
+}
+
+
+
+
+
+
+
+/* Styling the Desktop section */
+
+@media screen and (min-width: 991px){
+    .latest-blog{
+        padding: 6rem 5rem;
+    }
+
+
+    .blog-image-mobile{
+        display:none;
+    }
+
+    .blog-image-tablet{
+        display:none;
+    }
+
+
+    .blog-content{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+
+    }
+
+    .blog-subtitle{
+        font-size: 2.5rem;
+    }
+    
+
+    
+    .latest-blog-card{
+        display: grid;
+        grid-template-columns: auto auto;
+        gap:2rem;
+        /* justify-content: space-between;
+        align-items: center; */
+        padding: 3rem 0 4rem 4rem;
+
+    }
+
+     .blog-image{
+        position:relative;
+         width: 100%;
+        height: 100%; 
+    } 
+
+    .blog-txt-1{
+        font-size: 0.813rem;
+    }
+
+    .blog-txt-2{
+        font-size:2rem;
+    }
+
+    .blog-p{
+        font-size:1rem;
+    }
+
+    .blog-txt-3{
+        font-size: 1rem;
+    }
+
+    
+}

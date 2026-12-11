@@ -1,0 +1,260 @@
+/* styling the features section */
+
+.features-container{
+    padding:2rem 3rem;
+}
+
+.features{
+    display: flex;
+    flex-direction: column;
+    padding: 0  2rem 0 0;
+}
+
+.features-title{
+        font-size:0.875rem;
+        font-weight:600;
+        background:linear-gradient( #5635dd,  #e63573);
+        -webkit-background-clip:text;
+        -webkit-text-fill-color:transparent;
+        font-family:var(--primary-font);
+        line-height:1.5;
+        letter-spacing:0.05rem;
+    }
+
+.features-subtitle{
+        font-size:1.75rem;
+        font-weight:600;
+        font-family:var(--secondary-font);
+        line-height:135%;
+        letter-spacing:0.05rem;
+        color:#131313;
+        font-style:SemiBold;
+        margin-bottom:1rem;
+    }
+
+.features-paragraph{
+        font-family:var(--primary-font);
+        font-weight:500;
+        font-style:medium;
+        font-size:0.75rem;
+        line-height:1.5;
+        color:#aaaaaa;
+        margin-bottom:2rem;
+        
+    }
+
+
+.feature-btn{
+    position:relative;
+    width:172px;
+    height:67px;
+    margin-bottom:2rem;
+}
+
+.feature-btn-bg{
+    position:absolute;
+    top:5px;
+    left:7px;
+    width:100%;
+    height:100%;
+    background:linear-gradient(  #4d34e3, #e93470);
+}
+
+.feature-btn-txt{
+    position:absolute;
+    width:100%;
+    height:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family: var(--primary-font);
+    font-size:1rem;
+    background:#000;
+    color:#fff;
+}
+
+.features-card img {
+        width:100%;
+        max-width:100%;
+        object-fit: cover;
+}
+
+.feature-card-txt{
+        font-size:1.5rem;
+        font-weight:600;
+        font-family:var(--secondary-font);
+        line-height:140%;
+        color:#131313;
+        font-style:SemiBold;
+        margin-bottom:1rem;
+    }
+
+
+    .feature-card-paragraph{
+        font-family:var(--primary-font);
+        font-weight:500;
+        font-style:medium;
+        font-size:1rem;
+        line-height:140%;
+        color:#aaaaaa;
+        margin-bottom:4rem;
+        
+    }
+
+
+
+
+
+/* Styling The Tablet Section*/
+
+@media screen and (min-width:768px) and (max-width:990px){
+
+     .features-container{
+        display:grid;
+        grid-template-columns:1fr 1.2fr;
+        gap:1rem;
+        align-items:start;
+        padding:2rem 4rem;
+    } 
+
+    /* .features-container{
+        display:flex;
+        flex-direction: row;
+        row-gap: 1rem;
+    } */
+
+    .features-subtitle{
+        font-size:2rem;
+    }
+
+
+     .features-card{
+        display:grid;
+        grid-template-columns:repeat(2,1fr);
+        column-gap:1.5rem;
+
+    }
+
+    .feature-card-txt{
+        font-size:1.125rem;
+    }
+
+    .feature-card-paragraph{
+        font-size:0.7rem;
+    }
+
+   
+    /* styling the order of the Image */
+
+    .ux-experience{
+        order:1;
+    }
+
+    .product-analysis{
+        order:3;
+    }
+
+    .UI-design{
+        order:2;
+    }
+
+    .product-design{
+        order:4;
+    } 
+
+    /* styling the position of the images */
+    .ux-experience{
+        margin-top:2rem;
+    }
+
+    .UI-design{
+         margin-bottom:2rem; 
+    }
+
+    .product-analysis{
+     margin-top:2rem; 
+     margin-bottom: 0;
+    }
+
+    .product-design{
+        margin-bottom:2rem;
+        margin-top: 0; 
+    }
+}
+
+
+
+
+
+ /* Styling The Desktop Section */
+
+@media screen and (min-width:991px){
+
+
+     .features-container{
+        display:grid;
+        grid-template-columns:1fr 1.2fr;
+        gap:1rem;
+        align-items:start;
+        padding:2rem 4rem;
+    } 
+
+
+    .features-subtitle{
+        font-size:2.5rem;
+    } 
+
+    .features-paragraph{
+       font-size: 1rem; 
+    }
+   
+    
+     .features-card{
+        display:grid;
+        grid-template-columns:repeat(2,1fr);
+        column-gap:1.5rem;
+
+    }
+
+
+
+    /* styling the order of the Image */
+
+    .ux-experience{
+        order:1;
+    }
+
+    .product-analysis{
+        order:3;
+    }
+
+    .UI-design{
+        order:2;
+    }
+
+    .product-design{
+        order:4;
+    } 
+
+    /* styling the position of the images */
+    .ux-experience{
+        margin-top:2rem;
+    }
+
+    .UI-design{
+         margin-bottom:2rem; 
+    }
+
+    .product-analysis{
+     margin-top:2rem; 
+     margin-bottom: 0;
+    }
+
+    .product-design{
+        margin-bottom:2rem;
+        margin-top: 0; 
+    }
+   
+}
+
+
