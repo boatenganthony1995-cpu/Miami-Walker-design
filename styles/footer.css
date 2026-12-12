@@ -65,6 +65,7 @@
     -webkit-text-fill-color: transparent;
     font-family:var(--primary-font);
     margin-top: 2rem;
+    cursor: pointer;
 }
 
 .logo span:first-child{
@@ -73,6 +74,12 @@
 
 .logo span:last-child{
     color:#6366f1;
+}
+
+.footer-logo:hover{
+    filter:
+        drop-shadow(0 0 20px #D63882)
+        drop-shadow(0 0 30px #6938D2);
 }
 
 .footer-logo:hover{

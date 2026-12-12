@@ -73,6 +73,25 @@
     color:#fff;
 }
 
+ .feature-btn {
+        transition: 0.5s ease;
+    }
+
+    .feature-btn:hover{
+        transform: translate(-10px);
+    }
+
+
+    .feature-txt{
+        transition: 0.5s ease;
+    }
+
+    .feature-btn:hover  .feature-btn-bg{
+        background:linear-gradient(90deg, #6938d2, #d63882)
+    }
+
+
+
 .features-card img {
         width:100%;
         max-width:100%;

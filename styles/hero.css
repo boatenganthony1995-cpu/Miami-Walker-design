@@ -90,6 +90,23 @@
 }
 
 
+ .book-btn {
+        transition: 0.5s ease;
+    }
+
+    .book-btn:hover{
+        transform: translate(-10px);
+    }
+
+
+    .book-txt{
+        transition: 0.5s ease;
+    }
+
+    .book-btn:hover  .book-btn-bg{
+        background:linear-gradient(90deg, #6938d2, #d63882)
+    }
+
 
 
 

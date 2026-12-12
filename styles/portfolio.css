@@ -56,6 +56,23 @@
     color:#fff;
 }
 
+ .portfolio-btn {
+        transition: 0.5s ease;
+    }
+
+    .portfolio-btn:hover{
+        transform: translate(-10px);
+    }
+
+
+    .portfolio-txt{
+        transition: 0.5s ease;
+    }
+
+    .portfolio-btn:hover  .portfolio-btn-bg{
+        background:linear-gradient(90deg, #6938d2, #d63882)
+    }
+
 .portfolio-image-h1{
         font-size:0.75rem;
         font-weight:600;

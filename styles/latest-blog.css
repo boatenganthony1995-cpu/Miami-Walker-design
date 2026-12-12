@@ -61,6 +61,23 @@
     color:#000;
 }
 
+ .blog-btn {
+        transition: 0.5s ease;
+    }
+
+    .blog-btn:hover{
+        transform: translate(-10px);
+    }
+
+
+    .blog-btn-txt{
+        transition: 0.5s ease;
+    }
+
+    .blog-btn:hover  .blog-btn-bg{
+        background:linear-gradient(90deg, #6938d2, #d63882)
+    }
+
 .blog-txt-1{
     font-family: var(--primary-font);
     font-weight: 500;
