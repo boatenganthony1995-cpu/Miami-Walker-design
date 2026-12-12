@@ -1,0 +1,185 @@
+/* Styling The Testimony Section */
+.testimony-container{
+    padding:4rem ;
+}
+
+.testimony-title{
+        font-size:0.875rem;
+        font-weight:600;
+        background:linear-gradient( #5635dd,  #e63573);
+        -webkit-background-clip:text;
+        -webkit-text-fill-color:transparent;
+        font-family:var(--primary-font);
+        line-height:1.6;
+        letter-spacing:0.05rem;
+        text-transform: uppercase;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+.testimony-subtitle{
+        font-size:1.625rem;
+        font-weight:600;
+        font-family:var(--secondary-font);
+        line-height:135%;
+        letter-spacing:0.05rem;
+        color:#131313;
+        font-style:SemiBold;
+        margin-bottom:2rem;
+    }
+
+.testimony-card{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 2rem;
+    
+}
+
+.testimony-card img{
+    width:35.3px;
+    height:35.3px;
+    margin-bottom: 1.5rem;
+}
+
+
+.testimony-p{
+    font-family: var(--secondary-font);
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 1rem;
+    color:#000;
+}
+
+.testimony-name{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-top:1.5rem;
+}
+
+.person{
+    display:flex;
+    align-items:center;
+    gap:0.75rem;
+}
+
+.person img{
+    width:44.13px;
+    height:44.13px;
+    border-radius:50%;
+}
+
+.person h1{
+    font-family: var(--secondary-font);
+    font-weight: 500;
+    font-style: medium;
+    font-size:1.103rem ;
+    color:#090d23;
+    margin:0;
+    /* margin-top: -70px; */
+}
+
+
+.rating{
+    display:flex;
+    align-items:center;
+    gap:0.4rem;
+}
+
+.rating img{
+    width:44.13px;
+    height:44.14px;
+    display:block;
+}
+
+.rating h2{
+    font-family: var(--secondary-font);
+    font-weight: 500;
+    font-style: SemiBold;
+    font-size:1rem ;
+    color:#090d23;
+    line-height: 1;
+    margin:0;
+}
+
+
+
+
+/* Styling The Tablet */
+
+@media screen and (min-width:768px) and (max-width:990px){
+
+    .testimony-subtitle{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .testimony{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap:2rem;
+    }
+    .testimony-card{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 2rem;
+    /* justify-content: center;
+    align-items: center; */
+    }
+
+    .testimony-p{
+        font-size: 0.875rem;
+    }
+
+    .person h1{
+        font-size: 0.8rem;
+    }
+
+     .rating img{
+        width: 30.13px;
+        height:30.13px;
+    } 
+
+    .rating h2{
+        font-size: 0.875rem;
+    }
+
+}
+
+
+
+
+/* Styling The Desktop Section */
+
+@media screen and (min-width:991px){
+
+    .testimony-subtitle{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .testimony{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap:3rem;
+    }
+    .testimony-card{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 2rem;
+    /* justify-content: center;
+    align-items: center; */
+    }
+
+    .testimony-p{
+        font-size: 1.125rem;
+    }
+
+
+}
