@@ -145,14 +145,18 @@
         background:none;
         -webkit-text-fill-color:#fff;
         position:relative;
+        margin-bottom: 0;
+        line-height: 1;
+        }
         /* z-index:10; */
-    }
+    
 
     .walker{
         display:block;
         font-size:3.894rem;
         color:#000;
         margin-top:0; 
+        line-height: 1;
     }
 
     .hero-txt{

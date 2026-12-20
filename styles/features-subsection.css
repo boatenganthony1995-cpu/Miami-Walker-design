@@ -2,7 +2,7 @@
 
 
 .subsection-container{
-    padding:4rem;
+    padding:6rem 4rem;
     display: flex;
     flex-direction: row;
     justify-content: space-between;

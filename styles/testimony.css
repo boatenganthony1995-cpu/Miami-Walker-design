@@ -1,6 +1,7 @@
 /* Styling The Testimony Section */
 .testimony-container{
     padding:4rem ;
+    overflow: hidden;
 }
 
 .testimony-title{
@@ -28,6 +29,18 @@
         font-style:SemiBold;
         margin-bottom:2rem;
     }
+
+    .testimony {
+    display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap:3rem;
+        width: 100%;
+
+    animation: testimony-scroll 30s linear infinite;
+}
+
 
 .testimony-card{
     display: flex;
@@ -89,9 +102,10 @@
 }
 
 .rating img{
-    width:44.13px;
-    height:44.14px;
+    width:15.13px;
+    height:25.14px; 
     display:block;
+    color:rgba(238, 207, 9, 0.6);
 }
 
 .rating h2{
@@ -105,7 +119,15 @@
 }
 
 
+@keyframes testimony-scroll {
+    from {
+        transform: translateX(0);
+    }
 
+    to {
+        transform: translateX(-50%);
+    }
+}
 
 /* Styling The Tablet */
 
@@ -179,6 +201,9 @@
 
     .testimony-p{
         font-size: 1.125rem;
+    }
+    .rating {
+        margin-right: 3rem;
     }
 
 

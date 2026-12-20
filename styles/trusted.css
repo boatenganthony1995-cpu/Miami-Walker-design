@@ -1,4 +1,11 @@
 /* Styling the Trusted By Section */
+.trusted-container{
+    padding:5rem 8rem;
+    margin:5rem 5rem;
+    overflow: hidden;
+    /* width: 100%; */
+}
+
 
 .trusted-title {
     font-family: Inter;
@@ -9,13 +16,15 @@
     text-align: center;
     margin-bottom: 5rem;
     letter-spacing: 0.048rem;
+    color:#12141d;
 }
 
 .trusted-content {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    /* gap: 2rem; */
+     gap: 10rem;
+    animation: trusted-marquee 30s linear infinite;
     
 }
 
@@ -44,6 +53,23 @@
     padding:0 0.5rem;
 }
 
+.trusted-container > div{
+    flex-shrink: 0;
+}
+
+@keyframes trusted-marquee{
+    from{
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+   
+}
+
+.trusted-container:hover{
+    animation-play-state: paused;
+}
 
 
 
@@ -51,13 +77,14 @@
     
     .trusted-container {
     padding: 6rem 2rem;
+    margin:0;
 }
 
 
-    .paperz,
+    /* .paperz,
     .gobona{
         display:none;
-    }
+    } */
 
     .trusted-content {
         flex-direction: row;
