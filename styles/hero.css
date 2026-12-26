@@ -114,7 +114,11 @@
 
 @media screen and (max-width:768px){
 
+    .hero-section{
+        padding:0 1rem;
+    }
     .hero-container{
+        padding:0 1rem; 
         flex-direction:column;
         gap:0;
     }
@@ -156,15 +160,17 @@
         font-size:3.894rem;
         color:#000;
         margin-top:0; 
-        line-height: 1;
+        line-height: 0;
     }
 
     .hero-txt{
         max-width:100%;
         font-size:20px;
-        line-height:1.7;
-        margin:20px auto 35px;
+        line-height:25.43px;
         text-align:center;
+        margin-top: 3.5rem;
+
+
     }
 
     .book-btn{

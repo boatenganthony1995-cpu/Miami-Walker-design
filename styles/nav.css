@@ -14,7 +14,8 @@
     font-weight:700;
     line-height:1;
     background:linear-gradient( #D63882, #6938D2);
-    -webkit-background-clip: text; 
+    -webkit-background-clip: text;
+    background-clip: text; 
     -webkit-text-fill-color: transparent;
     font-family:var(--primary-font);
     cursor: pointer;
@@ -34,7 +35,6 @@
         drop-shadow(0 0 20px #D63882)
         drop-shadow(0 0 30px #6938D2);
 }
-
 
 
 
@@ -135,7 +135,7 @@
 
 /*Hover Effects on The Contact Button */
 .nav-links li:last-child:hover::before {
-    transform: translate(6px, -6px);
+    transform: translate(6px, 6px);
 }
 
 
@@ -148,10 +148,22 @@
 }
 
 
-.menu-btn{
+.hamburger{
     display:none;
-    font-size:1.8rem;
     cursor:pointer;
+    border:1px solid rgb(205, 130, 198);
+}
+
+.bar{
+    display: block;
+    width:25px;
+    height: 3px;
+    margin:5px auto;
+    -webkit-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+    background:linear-gradient(90deg,#D63882, #6938D2);
+   
+
 }
 
 
@@ -160,62 +172,61 @@
 /* MOBILE */
 @media (max-width:768px){
 
-    .navbar{
-        padding:2rem;
-        position: relative;
+     .navbar{
+        position:relative;
+        z-index:10001;
+        padding:3rem 3rem;
     }
 
-    .contact-btn{
-        display:block;
-    }
-    
-
-    .menu-btn{
-        display:block;
-        font-size:2rem;
-        cursor: pointer;
-        z-index: 1001;
+    .logo{
+        position:relative;
+        z-index:10002;
     }
 
-    .menu-links.active{
-        display: flex;
-        flex-direction: column;
-        position:absolute;
-        top:100%;
-        left:0;
-        right: 0;
-        width: 100%;
-        background:#7f7c7c;
-        
-        padding:2rem;
-        gap:1rem;
-        transform: translateX(0);
-        /* box-shadow: 0 10px 20 rgb(0,0,0,0.1); */
 
+    .hamburger{
+        position: relative; 
+        display: block;
+        padding:0.5rem;
+        z-index: 10002;
     }
+
+    .hamburger.active .bar:nth-child(2){
+        opacity: 0;
+    }
+    .hamburger.active .bar:nth-child(1){
+        transform: translateY(8px)  rotate(45deg);
+    }
+    .hamburger.active .bar:nth-child(3){
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+
+
      .menu-links{
         position: fixed;
         top: 0;
         left: 0;
         width: 100%;
         height: 100vh;
-
-        /* background:#825656; */
-
+        background:#fff;
         display:flex;
         flex-direction:column;
         justify-content:center;
         align-items:center;
-
+        padding:2rem;
+        box-sizing: border-box;
         transform: translateX(100%);
         transition: transform 0.6s ease;
-
-        z-index:9999;
+        z-index:10000;
+        overflow-y:auto;
     }
 
-     .menu-links.active{
-        right:0;
+    .menu-links.active{
+        transform:translateX(0);
+
     }
+
 
     .nav-links{
         display:flex;
@@ -233,6 +244,5 @@
         display:block;
     }
 
-
-   
 }
+   

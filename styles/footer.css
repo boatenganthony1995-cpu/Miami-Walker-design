@@ -1,7 +1,7 @@
 /* Styling The footer Section */
 
 .footer-container{
-    padding:4rem;
+    padding:4rem 0;
 }
 
 .footer{
@@ -17,9 +17,10 @@
     font-weight:600;
     background:linear-gradient( #5635dd,  #e63573);
     -webkit-background-clip:text;
+    background-clip:text;
     -webkit-text-fill-color:transparent;
     line-height:1.6;
-    letter-spacing:0.05rem;
+    letter-spacing:0.15rem;
     text-transform: uppercase;
 }
 
@@ -28,11 +29,13 @@
     font-weight: 600;
     font-style: SemiBold;
     font-size:2.25rem ;
+    line-height:135% ;
     color:#131313;
     margin-bottom: 2rem;
     display: flex;
     justify-content: center;
     align-items: center;
+    display: flex;
     padding:0 10rem;
 }
 
@@ -67,6 +70,7 @@
     line-height:1;
     background:linear-gradient( #D63882, #6938D2);
     -webkit-background-clip: text; 
+    background-clip: text;
     -webkit-text-fill-color: transparent;
     font-family:var(--primary-font);
     margin-top: 2rem;
@@ -93,7 +97,7 @@
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    padding:0;
+    padding:0 2rem;
 }
 
 .footer-txt{
@@ -160,14 +164,34 @@ hr{
 
 @media screen and (min-width:991px){
 
-        .footer-txt{
+    .footer-container{
+    padding:4rem 0;
+    }
+
+    .footer-title{
+        font-size: 1rem;
+    }
+
+    .footer-subtitle{
+        font-size: 3.75rem;
+    }
+
+    .footer-txt{
             display:flex;
             flex-wrap: wrap;
             align-items: center;
  
     }
         .footer-links{
-        padding:0 24rem;
+        padding:0 35rem;
+    }
+
+    .footer-txt h3{
+        padding:0 4rem;
+    }
+
+    .footer-txt h4{
+        padding:0 4rem;
     }
 
     .footer-txt hr{

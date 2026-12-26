@@ -1,16 +1,45 @@
 
+// const hamburger = document.querySelector(".hamburger");
+// const navLink = document.querySelector(".nav-links");
 
-const menuBtn = document.getElementById('menuBtn');
-const menuLinks = document.querySelector('.menu-links');
+// hamburger.addEventListener("click", () =>{
+//     hamburger.classList.toggle("active");
+//     navLink.classList.toggle("active");
+// });
 
-menuBtn.addEventListener('click', () => {
 
-    menuLinks.classList.toggle('active');
+// document.querySelectorAll(".nav-links").forEach((link) => {
+//     link.addEventListener("click", () => {
+//         hamburger.classList.remove("active");
+//         navLink.classList.remove("active");
+//     });
+// });
 
-    if(menuLinks.classList.contains('active')){
-        menuBtn.innerHTML = '✕';
-    } else {
-        menuBtn.innerHTML = '☰';
-    }
+
+const hamburger = document.querySelector(".hamburger");
+
+const navLink = document.querySelector(".menu-links");
+
+
+// OPEN AND CLOSE MOBILE MENU
+hamburger.addEventListener("click", () => {
+
+    hamburger.classList.toggle("active");
+
+    navLink.classList.toggle("active");
+
+});
+
+
+// CLOSE MENU WHEN A LINK IS CLICKED
+document.querySelectorAll(".nav-links a").forEach((link) => {
+
+    link.addEventListener("click", () => {
+
+        hamburger.classList.remove("active");
+
+        navLink.classList.remove("active");
+
+    });
 
 });

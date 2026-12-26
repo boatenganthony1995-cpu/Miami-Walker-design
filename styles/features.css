@@ -1,13 +1,13 @@
 /* styling the features section */
 
 .features-container{
-    padding:2rem 3rem;
+    padding:2rem 2rem;
 }
 
 .features{
     display: flex;
     flex-direction: column;
-    padding: 0  2rem 0 0;
+    padding: 0;
 }
 
 .features-title{
@@ -15,6 +15,7 @@
         font-weight:600;
         background:linear-gradient( #5635dd,  #e63573);
         -webkit-background-clip:text;
+         background-clip:text;
         -webkit-text-fill-color:transparent;
         font-family:var(--primary-font);
         line-height:1.5;
@@ -39,7 +40,7 @@
         font-size:0.75rem;
         line-height:1.5;
         color:#aaaaaa;
-        margin-bottom:2rem;
+        margin-bottom:1rem;
         
     }
 
@@ -65,7 +66,7 @@
         line-height:140%;
         color:#131313;
         font-style:SemiBold;
-        margin-bottom:1rem;
+        /* margin-bottom:1rem; */
     }
 
 
@@ -76,7 +77,7 @@
         font-size:1rem;
         line-height:140%;
         color:#aaaaaa;
-        margin-bottom:4rem;
+        margin-bottom:2rem;
         
     }
 
@@ -87,7 +88,7 @@
 /* Styling The Tablet Section*/
 
 @media screen and (min-width:768px) and (max-width:990px){
-
+    
      .features-container{
         display:grid;
         grid-template-columns:1fr 1.2fr;

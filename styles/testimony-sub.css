@@ -2,7 +2,7 @@
 
 .testimony-sub-container{
     background-color:#181818 ;
-    padding: 4rem 4rem;
+    padding: 4rem 3rem;
 }
 
 .sub-faqs{
@@ -17,6 +17,7 @@
     font-weight:600;
     background:linear-gradient( #5635dd,  #e63573);
     -webkit-background-clip:text;
+    background-clip:text;
     -webkit-text-fill-color:transparent;
     line-height:1.6;
     letter-spacing:0.05rem;
@@ -68,11 +69,14 @@
 /* Styling The Tablet Section */
 
 @media screen and (min-width:768px) and (max-width:990px){
+    
     .testimony-sub-container{
     display: grid;
     grid-template-columns: 1.2fr 1fr;
     align-items: start;
     gap:3rem;
+    padding: 4rem 4rem;
+    /* padding: 0 1rem; */
     
     }
 
