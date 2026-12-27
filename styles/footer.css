@@ -9,7 +9,7 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
-}
+} 
 
 .footer-title{
     font-family:var(--primary-font);
@@ -22,6 +22,11 @@
     line-height:1.6;
     letter-spacing:0.15rem;
     text-transform: uppercase;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+
 }
 
 .footer-subtitle{
@@ -29,14 +34,16 @@
     font-weight: 600;
     font-style: SemiBold;
     font-size:2.25rem ;
-    line-height:135% ;
+    line-height:135% ; 
     color:#131313;
     margin-bottom: 2rem;
     display: flex;
-    justify-content: center;
+    flex-direction: column;
     align-items: center;
-    display: flex;
-    padding:0 10rem;
+    justify-content: center;
+    padding:0 1.5rem;
+   
+    
 }
 
 .footer-contact{
@@ -110,8 +117,10 @@
 
 .footer-txt{
     font-family: var(--secondary-font);
+    font-weight: 500;
     font-size: 0.875rem;
     font-style: Medium;
+    line-height: 100%;
     color:#acacac;
 }
 
@@ -127,14 +136,25 @@ hr{
 /* Styling The Tablet Section */
 
 @media screen and (min-width:768px) and (max-width:990px){
-    /* .footer-container{
-        padding:4rem;
-    } */
+    .footer-container{
+        padding:4rem 0;
+    } 
+     
+     .footer-subtitle{
+        font-size: 2.875rem;
+     }
     .footer-txt{
         display:flex;
         flex-wrap: wrap;
         align-items: center;
+         flex-direction: row;
+        justify-content: space-between;
+        font-size: 0.867rem;
  
+    }
+
+    .footer-links{
+        padding:0 15rem;
     }
 
     .footer-txt hr{
@@ -152,10 +172,14 @@ hr{
         
     }
 
-    .footer-txt{
-        flex-direction: row;
-        justify-content: space-between;
+    .footer-txt h3{
+        padding:0 2rem;
+         }
+
+    .footer-txt h4{
+        padding:0 2rem;
     }
+
 }
 
 
@@ -180,15 +204,19 @@ hr{
             display:flex;
             flex-wrap: wrap;
             align-items: center;
+            font-size:1.125rem;
+            flex-direction: row;
+            justify-content: space-between;
+        
  
-    }
-        .footer-links{
+            }
+    .footer-links{
         padding:0 35rem;
-    }
+        }
 
     .footer-txt h3{
         padding:0 4rem;
-    }
+         }
 
     .footer-txt h4{
         padding:0 4rem;
