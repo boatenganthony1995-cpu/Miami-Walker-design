@@ -12,8 +12,8 @@
         background-clip:text;
         -webkit-text-fill-color:transparent;
         font-family:var(--primary-font);
-        line-height:1.6;
-        letter-spacing:0.05rem;
+        line-height:160%;
+        letter-spacing:15%;
         text-transform: uppercase;
         display: flex;
         justify-content: center;
@@ -28,7 +28,6 @@
         font-weight:600;
         font-family:var(--secondary-font);
         line-height:135%;
-        letter-spacing:0.05rem;
         color:#131313;
         font-style:SemiBold;
         margin-bottom:2rem;
@@ -42,7 +41,7 @@
         gap:3rem;
         width: 100%;
 
-    animation: testimony-scroll 8s linear infinite;
+    animation: testimony-scroll 20s linear infinite;
 }
 
 
@@ -130,7 +129,7 @@
     }
 
     to {
-        transform: translateX(-100%);
+        transform: translateX(-150%);
     }
 }
 
@@ -144,7 +143,7 @@
         font-size:0.875rem;
          }
         .testimony-subtitle{
-            font-size: 2.25rem;
+            font-size: 1.775rem;
         }
 
 
@@ -154,13 +153,13 @@
         }
 
         to {
-            transform: translateX(-1000%);
+            transform: translateX(-300%);
         }
      }
 
      .testimony {
 
-        animation: testimony-scroll 25s linear infinite;
+        animation: testimony-scroll 15s linear infinite;
     }
 }
 

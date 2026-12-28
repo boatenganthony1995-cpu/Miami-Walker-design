@@ -1,7 +1,8 @@
 /* Styling the Trusted By Section */
 .trusted-container{
-    padding:6rem 4rem;
-    margin:5rem 0;
+    padding:0 4rem;
+    /* margin:rem 0; */
+    margin-bottom: 3rem;
     overflow: hidden;
     /* width: 100%; */
 }
@@ -24,7 +25,7 @@
     flex-direction: row;
     justify-content: space-between;
      gap: 6rem;
-    animation: trusted-marquee 55s linear infinite;
+    animation: trusted-marquee 20s linear infinite;
     
 }
 
@@ -62,7 +63,7 @@
         transform: translateX(0);
     }
     to {
-        transform: translateX(-1000%);
+        transform: translateX(-300%);
     }
    
 }
@@ -93,12 +94,12 @@
         transform: translateX(0);
     }
     to {
-        transform: translateX(-1000%);
+        transform: translateX(-300%);
     }
 }
 
 .trusted-content {
-    animation: trusted-marquee 20s linear infinite;
+    animation: trusted-marquee 10s linear infinite;
       gap: 3rem;
 }
 
