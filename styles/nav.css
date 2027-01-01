@@ -1,0 +1,269 @@
+  /* Styling the nav section */
+   .navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:3rem 6rem;
+
+}
+
+  .logo{
+    display:flex;
+    flex-direction:column;
+    font-size: 1.5rem;
+    font-weight:700;
+    line-height:1;
+    background:linear-gradient( #D63882, #6938D2);
+    -webkit-background-clip: text;
+    background-clip: text; 
+    -webkit-text-fill-color: transparent;
+    font-family:var(--primary-font);
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+.logo span:first-child{
+    color:#D63882;
+}
+
+.logo span:last-child{
+    color:#6366f1;
+}
+
+.logo:hover{
+    filter:
+        drop-shadow(0 0 20px #D63882)
+        drop-shadow(0 0 30px #6938D2);
+}
+
+
+
+/*   NAVIGATION CONTAINER  */
+
+.menu-links {
+    display: flex;
+    align-items: center;
+}
+
+/*  NAVIGATION LINKS  */
+
+.nav-links {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    margin: 0;
+    padding: 0 4rem 0 0 ;
+}
+
+
+
+/*Navigation list items */
+
+.nav-links li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+/* Navigation anchor tags */
+
+.nav-links a {
+    font-size: 1.125rem;
+    font-weight:500;
+    font-style:Medium;
+    font-family:var(--primary-font);
+    font-weight:500;
+    line-height:150%;
+    color:#04091E;
+    line-height: 1.4;
+    transition: color 0.3s ease;
+}
+
+
+
+.nav-links li:last-child {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    
+}
+
+.nav-links .nav-btn{
+    position: relative;
+    display: inline-block;
+    align-items: center;
+    justify-content: center;
+    background: #000;
+    color: #fff;
+    width: 130px;
+    height: 50px;
+}
+#nav-txt{
+    display: flex;
+    justify-content: center;
+    
+
+}
+
+.nav-links li:last-child::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:linear-gradient(90deg, #6938d2, #d63882);
+    z-index: -1;
+    transition: transform 0.3s ease-in-out;
+} 
+
+
+
+/* Second Color Layer */
+.nav-links li:last-child::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: #d63882;
+    z-index: -2;
+    transition: transform 0.3s ease;
+}
+
+
+
+/*Hover Effects on The Contact Button */
+.nav-links li:last-child:hover::before {
+    transform: translate(6px, 6px);
+}
+
+
+
+/* Navigation link hover   */
+
+.nav-links li:not(:last-child) a:hover {
+    color: #fff;
+    background:linear-gradient(90deg, #6938d2, #d63882);
+}
+
+
+.hamburger{
+    display:none;
+    cursor:pointer;
+    border:1px solid rgb(205, 130, 198);
+}
+
+.bar{
+    display: block;
+    width:25px;
+    height: 3px;
+    margin:5px auto;
+    -webkit-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+    background:linear-gradient(90deg,#D63882, #6938D2);
+   
+
+}
+
+
+
+
+/* MOBILE */
+@media (max-width:768px){
+
+     .navbar{
+        position:relative;
+        z-index:10001;
+        padding:3rem 3rem;
+    }
+
+    .logo{
+        position:relative;
+        z-index:10002;
+    }
+
+
+    .hamburger{
+        position: relative; 
+        display: block;
+        padding:0.5rem;
+        z-index: 10002;
+    }
+
+    .hamburger.active .bar:nth-child(2){
+        opacity: 0;
+    }
+    .hamburger.active .bar:nth-child(1){
+        transform: translateY(8px)  rotate(45deg);
+    }
+    .hamburger.active .bar:nth-child(3){
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+
+
+     .menu-links{
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background:#fff;
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+        padding:2rem;
+        box-sizing: border-box;
+        transform: translateX(100%);
+        transition: transform 0.6s ease;
+        z-index:10000;
+        overflow-y:auto;
+    }
+
+    .menu-links.active{
+        transform:translateX(0);
+
+    }
+
+
+    .nav-links{
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        gap:2rem;
+    }
+
+    .nav-links a{
+        color:#000;
+        font-size:1rem;
+    }
+
+    .contact-btn{
+        display:block;
+    }
+
+}
+
+
+
+/* Styling The Tablet Section */
+@media screen and (min-width:768px) and (max-width:990px){
+    .navbar{
+        padding:5rem 3rem;
+     }
+
+     .nav-links {
+        gap: 2rem;
+        margin: 0;
+        padding: 0 ;
+        }
+
+        .nav-links a {
+            font-size: 1rem;
+   
+        }
+
+}
+   

@@ -1,0 +1,153 @@
+/* Styling the Trusted By Section */
+.trusted-container{
+    padding:0 4rem;
+    /* margin:rem 0; */
+    margin-bottom: 3rem;
+    overflow: hidden;
+    /* width: 100%; */
+}
+
+
+.trusted-title {
+    font-family: "Inter, sans-serif";
+    font-weight: 500;
+    font-style:medium;
+    font-size: 1.125rem;
+    line-height: 1.5rem;
+    text-align: center;
+    margin-bottom: 5rem;
+    letter-spacing: 1px;
+    color:#12141d;
+}
+
+.trusted-content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+     gap: 6rem;
+    animation: trusted-marquee 20s linear infinite;
+    
+}
+
+.paperz,
+.dorfus,
+.gobona,
+.martino,
+.square {
+    /* font-family: "Inter, sans-serif"; */
+    font-weight: 500;
+    font-style:medium;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    text-align: center;
+}  
+
+.trusted-content span{
+    display: block;
+    /* text-align: center; */
+    font-size: 0.5rem;
+    font-weight: 500;
+    color: #555;
+    
+}
+.trusted-content img {
+    /* margin: 1rem auto;
+    gap: 1rem; */
+    padding:0 0.5rem;
+}
+
+.trusted-container > div{
+    flex-shrink: 0;
+}
+
+@keyframes trusted-marquee{
+    from{
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-150%);
+    }
+   
+}
+
+.trusted-container:hover{
+    animation-play-state: paused;
+}
+
+
+
+@media (max-width: 768px) {
+    
+.trusted-container {
+    padding: 2rem 2rem;
+    margin:0;
+}
+
+.trusted-title {
+    font-size: 0.875rem;
+    line-height: 1.137rem;
+    margin-bottom: 3rem;
+    letter-spacing: 0.048rem;
+}
+
+
+@keyframes trusted-marquee{
+    from{
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-300%);
+    }
+}
+
+.trusted-content {
+    animation: trusted-marquee 20s linear infinite;
+      gap: 3rem;
+}
+
+
+
+.trusted-content {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .trusted-content img {
+    /* margin: 1rem auto;
+    gap: 1rem; */
+    padding:0 0.5rem;
+    }
+}    
+
+
+
+
+@media screen and (min-width:768px) and (max-width:990px){
+        .trusted-container {
+            padding:0 2rem;
+            margin-top: 0;
+            } 
+
+        .trusted-title{
+            font-size: 0.875rem;
+        }
+}
+
+
+
+
+
+
+@media screen and (min-width: 991px){
+    
+     .trusted-container {
+    padding: 7rem 2rem 3rem 2rem;
+    }
+     
+    .trusted-title{
+            font-size: 1.125rem;
+        }
+    
+    
+} 

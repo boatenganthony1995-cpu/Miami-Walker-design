@@ -1,0 +1,247 @@
+/* Styling The footer Section */
+
+.footer-container{
+    padding:4rem 0;
+}
+
+.footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+} 
+
+.footer-title{
+    font-family:var(--primary-font);
+    font-size:0.875rem;
+    font-weight:600;
+    background:linear-gradient( #5635dd,  #e63573);
+    -webkit-background-clip:text;
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+    line-height:1.6;
+    letter-spacing:0.15rem;
+    text-transform: uppercase;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+
+}
+
+.footer-subtitle{
+    font-family: var(--secondary-font);
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size:1.875rem ;
+    line-height:135% ; 
+    color:#131313;
+    margin-bottom: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding:0 1.5rem;
+   
+    
+}
+
+.footer-contact{
+     background:linear-gradient( #5635dd,  #e63573);
+     width: 8.938rem;
+     height:8.938rem;
+     border-radius: 50%;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+     gap: 0.8rem;
+}
+
+.footer-contact h1{
+    font-family: var(--primary-font);
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 0.572rem;
+    color:#fff;
+}
+
+
+.footer-logo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-weight:700;
+    font-size: 1.5rem;
+    line-height:1;
+    background:linear-gradient( #D63882, #6938D2);
+    -webkit-background-clip: text; 
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family:var(--primary-font);
+    margin-top: 2rem;
+    cursor: pointer;
+}
+
+.logo span:first-child{
+    color:#D63882;
+}
+
+.logo span:last-child{
+    color:#6366f1;
+}
+
+.footer-logo:hover{
+    filter:
+        drop-shadow(0 0 20px #D63882)
+        drop-shadow(0 0 30px #6938D2);
+}
+
+
+.footer-links{
+    margin: 3rem 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding:0 2rem;
+}
+
+.footer-txt{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.footer-txt{
+    font-family: var(--secondary-font);
+    font-weight: 500;
+    font-size: 0.875rem;
+    font-style: Medium;
+    line-height: 100%;
+    color:#acacac;
+}
+
+hr{
+    border:none;
+    height:1px ;
+    background:#acacac;
+    width: 100%;
+    margin:1rem 0;
+
+}
+
+/* Styling The Tablet Section */
+
+@media screen and (min-width:768px) and (max-width:990px){
+    .footer-container{
+        padding:4rem 0;
+    } 
+     
+     .footer-subtitle{
+        font-size: 2.875rem;
+     }
+    .footer-txt{
+        display:flex;
+        flex-wrap: wrap;
+        align-items: center;
+         flex-direction: row;
+        justify-content: space-between;
+        font-size: 0.867rem;
+ 
+    }
+
+    .footer-links{
+        padding:0 15rem;
+    }
+
+    .footer-txt hr{
+        width: 100%;
+        order:1;
+    }
+
+    .footer-txt h4{
+        order:2;
+        
+    }
+
+    .footer-txt h3{
+        order:3;
+        
+    }
+
+    .footer-txt h3{
+        padding:0 2rem;
+         }
+
+    .footer-txt h4{
+        padding:0 2rem;
+    }
+
+}
+
+
+
+/* Styling The Desktop Section */
+
+@media screen and (min-width:991px){
+
+    .footer-container{
+    padding:4rem 0;
+    }
+
+    .footer-title{
+        font-size: 1rem;
+    }
+
+    .footer-subtitle{
+        font-size: 3.75rem;
+    }
+
+    .footer-txt{
+            display:flex;
+            flex-wrap: wrap;
+            align-items: center;
+            font-size:1.125rem;
+            flex-direction: row;
+            justify-content: space-between;
+        
+ 
+            }
+    .footer-links{
+        padding:0 35rem;
+        }
+
+    .footer-txt h3{
+        padding:0 4rem;
+         }
+
+    .footer-txt h4{
+        padding:0 4rem;
+    }
+
+    .footer-txt hr{
+        width: 100%;
+        order:1;
+    }
+
+    .footer-txt h4{
+        order:2;
+        
+    }
+
+    .footer-txt h3{
+        order:3;
+        
+    }
+
+    .footer-txt{
+        flex-direction: row;
+        justify-content: space-between;
+        font-size: 1.125rem;
+    }
+    
+}
+

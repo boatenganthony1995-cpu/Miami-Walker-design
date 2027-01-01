@@ -1,0 +1,70 @@
+/* Styling Features Subsection */
+
+
+.subsection-container{
+    padding:6rem 4rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.subsection-card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.subsection-txt{
+    font-family:var(--secondary-font); 
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size:3.371rem ;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    -webkit-text-stroke: 0.048rem transparent;
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    /* Gradient text outline */
+    -webkit-text-stroke: 0.048rem #A45CC0;
+}
+
+.subsection-p{
+    font-family: var(--primary-font);
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 0.771rem;
+    color:#000;
+    
+}
+
+
+
+ /* Styling The mobile Section */
+
+
+@media screen and (max-width:768px){
+    .subsection-container{
+        display:none;
+    }
+
+}
+
+
+
+
+ /* Styling The Desktop Section */
+
+@media screen and (min-width:991px){
+
+    .subsection-txt{
+        font-size:4.375rem ;
+    }
+    .subsection-p{
+        font-size:1rem ;
+    }
+
+}
