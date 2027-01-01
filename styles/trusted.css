@@ -34,6 +34,9 @@
 .gobona,
 .martino,
 .square {
+    /* font-family: "Inter, sans-serif"; */
+    font-weight: 500;
+    font-style:medium;
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -63,7 +66,7 @@
         transform: translateX(0);
     }
     to {
-        transform: translateX(-300%);
+        transform: translateX(-150%);
     }
    
 }
@@ -99,7 +102,7 @@
 }
 
 .trusted-content {
-    animation: trusted-marquee 10s linear infinite;
+    animation: trusted-marquee 20s linear infinite;
       gap: 3rem;
 }
 
